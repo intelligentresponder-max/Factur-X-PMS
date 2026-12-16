@@ -1,0 +1,8 @@
+# Echte Rechnungen nie ins Repo
+eingang/
+ausgang/
+fehler/
+archiv/
+pdf/
+*.pdf
+!beispiele/ANON_*.pdf
